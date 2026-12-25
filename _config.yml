@@ -1,0 +1,13 @@
+markdown: kramdown
+title: Yixing Teapot Reference
+description: "An open technical reference and practical toolkit for Yixing teapots, covering clay, forming, authentication, form, care, and tea pairing."
+exclude:
+  - README.md
+plugins:
+  - jekyll-relative-links
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: reference

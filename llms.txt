@@ -1,0 +1,25 @@
+# Yixing Teapot Reference
+
+An open reference and working toolkit for Yixing teapots. It connects clay characteristics, forming traces, and aesthetic form. Use field tables, decision paths, pairing data, and worksheets to select, compare, and record a pot.
+
+## Documents
+
+- [01 — Yixing Teapot Glossary](docs/glossary.md): Grouped definitions for clay, anatomy, forming, firing, marks, shapes, and tea.
+- [02 — Yixing Clay Families: Field Reference](docs/clay-families.md): Ore, fired color, surface, forming behavior, common confusions, and distinguishing reads across the clay families.
+- [03 — Yixing Teapot Forming: Process and Trace Guide](docs/forming-methods-and-cost.md): Four body-forming routes, process-matched traces, and cost drivers.
+- [04 — Yixing Teapot Marks and Seals](docs/marks-and-seals.md): Seal locations, makers and organizations, Seal Script, and historical marks.
+- [05 — Yixing Teapot Form Reading Worksheet](docs/form-and-proportions.md): A no-score worksheet for family logic, proportion, line, mass, lid-mouth relation, and visual balance.
+- [06 — Yixing Teapot Authentication: A Field Protocol](docs/authentication-protocol.md): A decision path through clay, forming, age, common tests, and the whole-pot form judgment.
+- [07 — Yixing Teapot Seasoning, Daily Care, and Storage](docs/seasoning-care-and-storage.md): First-use preparation, cleaning, patina, and storage routines.
+- [08 — Yixing Teapot and Tea Pairing: Data Reference](docs/tea-pairing-matrix.md): Tea-to-clay and clay-to-tea lookup, shared-pot rules, and JSON data.
+- [09 — Yixing Teapot Selection Guide](docs/teapot-selection-guide.md): A decision path that turns tea, use, and inspection findings into a clay and form recommendation.
+- [10 — Why Aesthetic Form Is the Highest Authentication Standard](docs/form-aesthetic-authentication.md): The reasoning behind form as the final synthesis of material, craft, and structure.
+
+## Source Library
+
+- [Yixing Teapot Guide](https://dxyzisha.com/yixing-teapot-guide)
+- [Yixing Teapot Marks](https://dxyzisha.com/yixing-teapot-marks)
+- [Yixing Teapot Shapes](https://dxyzisha.com/yixing-teapot-shapes)
+- [How to Spot a Fake Yixing Teapot](https://dxyzisha.com/how-to-spot-fake-yixing-teapot)
+- [How to Choose a Yixing Teapot](https://dxyzisha.com/how-to-choose-a-yixing-teapot)
+- [Which Teapot for Which Tea](https://dxyzisha.com/yixing-teapot-tea-pairing)

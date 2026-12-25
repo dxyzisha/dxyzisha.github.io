@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "pairings": [
+    {"tea": "green_yellow", "primary_clay": ["Duanni", "Lvni"], "alternative_clay": [], "body_direction": "low_wide", "pairing_logic": "Faster heat release suits tender and open leaves."},
+    {"tea": "young_white", "primary_clay": ["Duanni", "Lvni"], "alternative_clay": [], "body_direction": "wide_flatter", "pairing_logic": "Gives large leaves room and releases heat more readily."},
+    {"tea": "aged_white", "primary_clay": ["Zini"], "alternative_clay": [], "body_direction": "tall", "pairing_logic": "Holds heat for longer steeps or boiling."},
+    {"tea": "light_oolong", "primary_clay": ["Hongni", "Duanni"], "alternative_clay": ["Lvni"], "body_direction": "round", "pairing_logic": "Concentrates aroma while leaving room for the leaves."},
+    {"tea": "roasted_oolong_yancha", "primary_clay": ["Zini", "Hongni"], "alternative_clay": ["Duanni (Jiangpo)"], "body_direction": "round_or_tall", "pairing_logic": "Retains heat for roasted and more developed profiles."},
+    {"tea": "dancong", "primary_clay": ["Zhuni", "Hongni"], "alternative_clay": ["Duanni (Jiangpo)", "Zini"], "body_direction": "round_or_tall", "pairing_logic": "A denser body concentrates high aroma; Zhuni is a common first pairing."},
+    {"tea": "black_tea", "primary_clay": ["Hongni", "Zini"], "alternative_clay": ["Duanni"], "body_direction": "round_or_tall", "pairing_logic": "Holds warmth and gathers fine aromatics."},
+    {"tea": "raw_puerh", "primary_clay": ["Zini (Dicaoqing)", "Duanni"], "alternative_clay": ["Hongni"], "body_direction": "round_or_tall", "pairing_logic": "A common route for layered, evolving infusions."},
+    {"tea": "ripe_puerh_dark_tea", "primary_clay": ["Zini"], "alternative_clay": ["Hongni (ripe puerh)"], "body_direction": "tall", "pairing_logic": "Sustained heat supports deeper, longer infusions."}
+  ],
+  "shared_pot_rules": [
+    {"tea_relationship": "similar oxidation, roast, and aroma profiles", "direction": "sharing can work"},
+    {"tea_relationship": "fresh tea with heavily roasted tea, or lightly oxidized tea with highly oxidized tea", "direction": "keep separate when possible"},
+    {"pot_character": "more open-pored with stronger adsorption", "direction": "keep to a narrower aroma profile"},
+    {"pot_character": "densely fired with weaker adsorption", "direction": "more tolerant of occasional changes; aromas still accumulate"}
+  ]
+}

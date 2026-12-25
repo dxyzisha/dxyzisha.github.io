@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <style>
+    :root { color-scheme: light; font: 16px/1.65 system-ui, sans-serif; }
+    body { max-width: 960px; margin: 2rem auto; padding: 0 1.25rem; color: #202124; }
+    h1, h2, h3 { line-height: 1.25; }
+    a { color: #0759a5; }
+    table { border-collapse: collapse; display: block; overflow-x: auto; }
+    th, td { border: 1px solid #d5d9df; padding: .55rem .7rem; text-align: left; }
+    th { background: #f3f5f7; }
+    pre { overflow-x: auto; padding: 1rem; background: #f5f6f8; }
+    .mermaid { overflow-x: auto; text-align: center; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <main>{{ content }}</main>
+  <script>
+    if (window.mermaid) {
+      document.querySelectorAll('pre code.language-mermaid').forEach((code) => {
+        const diagram = document.createElement('div');
+        diagram.className = 'mermaid';
+        diagram.textContent = code.textContent;
+        code.closest('pre').replaceWith(diagram);
+      });
+      mermaid.initialize({ startOnLoad: false, securityLevel: 'strict' });
+      mermaid.run({ querySelector: '.mermaid' });
+    }
+  </script>
+</body>
+</html>
